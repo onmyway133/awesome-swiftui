@@ -420,6 +420,7 @@ Introspect underlying UIKit components from SwiftUI
 - [UMST](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) - Desktop calendar widget and menu bar quick add that combine Google, iCloud, Outlook, Apple Reminders, Canvas, Todoist, Asana and Trello in one list.
 - [Louppe](https://github.com/murlexander/louppe-media-culler) - Photo viewer and sorter for JPEG and RAW folders: choose keepers with the keyboard and copy them without a library import. SwiftUI over AppKit for zoom and video, with XMP sidecar export.
 - [Menew](https://github.com/Quost/menew) - Menu bar toolkit: clipboard history, command palette, system monitor, notch panels and on-device AI
+- [Devtop](https://github.com/islandboymv/devtop) - htop for developers: every dev server, port, project, container, database and coding-agent session on your Mac, with one-click start and stop. SwiftUI screens with AppKit tables for the large lists, Liquid Glass on macOS 26.
 
 ### MultiPlatform Applications
 
