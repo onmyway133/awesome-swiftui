@@ -184,6 +184,7 @@ Introspect underlying UIKit components from SwiftUI
 - [SwiftUI-Animation](https://github.com/Arvindcs/SwiftUI-Animation) - Swiftui Animation
 - [SwiftUI-Animations](https://github.com/Inncoder/SwiftUI-Animations) - Code from instagram posts
 - [swift-ui-animation-components-and-libraries](https://github.com/Ramotion/swift-ui-animation-components-and-libraries) - Swift UI libraries, iOS components and animations
+- [FlowMotion](https://github.com/GRimAce11/FlowMotion) - Physics-based springs, shared-element hero transitions, liquid morphing and a timeline DSL for choreographed animations.
 
 ### Button
 
