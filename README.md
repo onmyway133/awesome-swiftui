@@ -420,6 +420,7 @@ Introspect underlying UIKit components from SwiftUI
 - [UMST](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) - Desktop calendar widget and menu bar quick add that combine Google, iCloud, Outlook, Apple Reminders, Canvas, Todoist, Asana and Trello in one list.
 - [Louppe](https://github.com/murlexander/louppe-media-culler) - Photo viewer and sorter for JPEG and RAW folders: choose keepers with the keyboard and copy them without a library import. SwiftUI over AppKit for zoom and video, with XMP sidecar export.
 - [Menew](https://github.com/Quost/menew) - Menu bar toolkit: clipboard history, command palette, system monitor, notch panels and on-device AI
+- [SwarmHub](https://github.com/conrader/swarmhub) - Open-source Grok Bot alternative: a native chat app that runs Claude Code, Codex, Gemini CLI and OpenCode as persistent bots on your Mac or an SSH server, with live tool steps and handoffs between bots. SwiftUI views over AppKit; MIT, free, macOS 14+.
 
 ### MultiPlatform Applications
 
