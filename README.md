@@ -25,6 +25,7 @@
     + [Countdown](#countdown)
     + [Confetti](#confetti)
     + [Drawer](#drawer)
+    + [Modal (sheet)](#modal-sheet)
     + [Form](#form)
     + [Gesture](#gesture)
     + [Grid](#grid)
@@ -32,6 +33,7 @@
     + [Indicator](#indicator)
     + [Keyboard](#keyboard)
     + [Loading](#loading)
+    + [Map](#map)
     + [Menu](#menu)
     + [Onboarding](#onboarding)
     + [Page](#page)
@@ -286,6 +288,7 @@ Introspect underlying UIKit components from SwiftUI
 ### Map
 
 - [ImmersiveMap](https://github.com/artembobkin/ImmersiveMap) - A Metal-rendered vector-tile map engine for SwiftUI with a 3D globe, flat map and live avatar markers (iOS & macOS).
+
 ### Menu
 
 - [EasyMenu](https://github.com/hdehghan/EasyMenu) - SwiftUI Menu but not only button
