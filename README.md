@@ -184,6 +184,7 @@ Introspect underlying UIKit components from SwiftUI
 - [SwiftUI-Animations](https://github.com/Shubham0812/SwiftUI-Animations) - Various types of Animations created in SwiftUI and can be used anywhere you want
 - [SwiftUI-Animation](https://github.com/Arvindcs/SwiftUI-Animation) - Swiftui Animation
 - [SwiftUI-Animations](https://github.com/Inncoder/SwiftUI-Animations) - Code from instagram posts
+- [MarqueeKit](https://github.com/GRimAce11/MarqueeKit) - Scrolling text that scrolls only when it overflows, with edge fading, adaptive speed and synchronised groups.
 - [swift-ui-animation-components-and-libraries](https://github.com/Ramotion/swift-ui-animation-components-and-libraries) - Swift UI libraries, iOS components and animations
 
 ### Button
