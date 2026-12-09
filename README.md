@@ -431,6 +431,7 @@ Introspect underlying UIKit components from SwiftUI
 - [Menew](https://github.com/Quost/menew) - Menu bar toolkit: clipboard history, command palette, system monitor, notch panels and on-device AI
 - [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) - Menu bar module and WidgetKit desktop widgets showing used and free space of every disk (internal, external, NAS) as rings, bars or numbers
 - [SwarmHub](https://github.com/conrader/swarmhub) - Open-source Grok Bot alternative: a native chat app that runs Claude Code, Codex, Gemini CLI and OpenCode as persistent bots on your Mac or an SSH server, with live tool steps and handoffs between bots. SwiftUI views over AppKit; MIT, free, macOS 14+.
+- [Devtop](https://github.com/islandboymv/devtop) - htop for developers: every dev server, port, project, container, database and coding-agent session on your Mac, with one-click start and stop. SwiftUI screens with AppKit tables for the large lists, Liquid Glass on macOS 26.
 
 ### MultiPlatform Applications
 
