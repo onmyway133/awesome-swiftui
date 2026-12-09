@@ -258,6 +258,7 @@ Introspect underlying UIKit components from SwiftUI
 - [SwiftUIFontIcon](https://github.com/huybuidac/SwiftUIFontIcon) - The easiest way to implement font icons in your SwiftUI project.
 - [SFSafeSymbols](https://github.com/piknotech/SFSafeSymbols) - Safely access Apple's SF Symbols using static typing
 - [SFSymbolsKit](https://github.com/WikipediaBrown/SFSymbolsKit) - Typed String, UIImage, and NSImage APIs for every SF Symbol, generated from Apple's catalog
+- [Jiggicons](https://github.com/adrianabelarde/jiggicons-swift) - 80 free animated icons for SwiftUI with spring motion and spatial sound; the full set of 6,010 is paid
 
 ### Guide
 
