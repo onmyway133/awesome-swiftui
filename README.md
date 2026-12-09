@@ -164,6 +164,7 @@ SwiftUI Image loading and Animation framework powered by SDWebImage
 - [JSONDrivenUI](https://github.com/EnesKaraosman/JSONDrivenUI) - Build native SwiftUI views from JSON, or convert SwiftUI code back to JSON
 - [Duo Here We Go](https://github.com/7aggag/Duo-here-we-go) - Agent skill that readies SwiftUI apps for iPhone Duo: checks sidebars against the hinge, the vertical bar and right-to-left layout, and captures every pose in English and Arabic
 - [swiftui-guided-design](https://github.com/zbkkkkz/swiftui-guided-design) - Agent skill for Claude Code and Codex that renders SwiftUI design options before coding, builds only approved items and pixel-diffs frozen screens
+- [Stringers](https://github.com/komako-workshop/stringers) - Open-source AI Skill & CLI for indie SwiftUI builders: 300+ curated iOS UI design systems (`DESIGN.md`), 100 on-device 60fps SwiftUI animations, 166 real iPhone onboarding/paywall flows, and a zero-dependency 26-rule App Store rejection preflight scanner. MIT.
 
 ### Inspection
 
@@ -381,6 +382,7 @@ Introspect underlying UIKit components from SwiftUI
 
 - [RedditOS](https://github.com/Dimillian/RedditOS) - SwiftUI Reddit client for macOS Big Sur
 - [ControlRoom](https://github.com/twostraws/ControlRoom) - A macOS app to control the Xcode Simulator
+- [AudioSmith](https://actnow.dev/audiosmith) - Open-source, local-first macOS app for on-device AI voice and audio generation on Apple Silicon.
 - [AppShot](https://github.com/L1cardo/AppShot) - App Store screen shot generator
 - [5 GUIs](https://github.com/ZeeZide/5GUIs) - Detect the GUI technology used in an app
 - [Pasteboard Viewer](https://github.com/sindresorhus/Pasteboard-Viewer) - View what's on the pasteboard
@@ -395,6 +397,7 @@ Introspect underlying UIKit components from SwiftUI
 - [Rime](https://github.com/Yvsleyen00941/Rime) - Minimalist macOS PDF reader where everything outside the page freezes into frosted ice for distraction-free focus.
 - [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native SwiftUI macOS workspace dashboard and daily heads-up display with a 24h dial and triage signals.
 - [Tape](https://github.com/Yvsleyen00941/Tape) - Stock ticker for macOS in the empty corner beside the Dock: one listing at a time, in its logo's colour.
+- [Veil](https://github.com/Yvsleyen00941/Veil) - Focus app for macOS that freezes the whole screen over, except the one or two apps you're working in.
 - [Revu](https://github.com/JuliusBrussee/revu-swift) - Local-first spaced repetition app for macOS with FSRS scheduling, Notion-inspired UI, Anki import, and study forecasting.
 - [ItsPaint](https://github.com/joshlin2201/itspaint) - MS Paint for the Mac. A SwiftUI interface over an AppKit document and canvas, with screenshot markup, step badges, pixelate, and background removal that uses no model.
 - [Lyrimuse](https://github.com/Yudaotor/lyrimuse) - Word-synced desktop lyrics for Apple Music, Spotify and browser web players. SwiftUI overlay, Dynamic Island capsule, lyrics window and menu bar text, with candidates from nine lyric sources scored on one scale to match the right version.
@@ -422,6 +425,7 @@ Introspect underlying UIKit components from SwiftUI
 - [UMST](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) - Desktop calendar widget and menu bar quick add that combine Google, iCloud, Outlook, Apple Reminders, Canvas, Todoist, Asana and Trello in one list.
 - [Louppe](https://github.com/murlexander/louppe-media-culler) - Photo viewer and sorter for JPEG and RAW folders: choose keepers with the keyboard and copy them without a library import. SwiftUI over AppKit for zoom and video, with XMP sidecar export.
 - [Menew](https://github.com/Quost/menew) - Menu bar toolkit: clipboard history, command palette, system monitor, notch panels and on-device AI
+- [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) - Menu bar module and WidgetKit desktop widgets showing used and free space of every disk (internal, external, NAS) as rings, bars or numbers
 
 ### MultiPlatform Applications
 
