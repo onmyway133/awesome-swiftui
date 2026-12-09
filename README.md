@@ -435,6 +435,13 @@ Introspect underlying UIKit components from SwiftUI
 - [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) - Menu bar module and WidgetKit desktop widgets showing used and free space of every disk (internal, external, NAS) as rings, bars or numbers
 - [SwarmHub](https://github.com/conrader/swarmhub) - Open-source Grok Bot alternative: a native chat app that runs Claude Code, Codex, Gemini CLI and OpenCode as persistent bots on your Mac or an SSH server, with live tool steps and handoffs between bots. SwiftUI views over AppKit; MIT, free, macOS 14+.
 - [Devtop](https://github.com/islandboymv/devtop) - htop for developers: every dev server, port, project, container, database and coding-agent session on your Mac, with one-click start and stop. SwiftUI screens with AppKit tables for the large lists, Liquid Glass on macOS 26.
+- [Memo Export](https://github.com/stanczykwyatt/memo-export) - Menu bar app that exports Voice Memos recordings as audio plus Markdown notes with timestamped transcripts, adding only new memos each run. Built with Swift 6, SwiftUI and AppKit.
+- [Podcast Export](https://github.com/stanczykwyatt/podcast-export) - Menu bar app that saves Apple Podcasts subscriptions as OPML and your listening history as Markdown, CSV and JSON. Built with Swift 6, SwiftUI and AppKit.
+- [Reading List Export](https://github.com/stanczykwyatt/reading-list-export) - Menu bar app that exports the Safari Reading List as Markdown, a bookmarks file and an Instapaper-style CSV, read status included. Built with Swift 6, SwiftUI and AppKit.
+- [Unblock Eject](https://github.com/stanczykwyatt/unblock-eject) - Menu bar app that shows which apps and processes keep a disk from ejecting, quits the one you pick politely and ejects. Built with Swift 6, SwiftUI and AppKit.
+- [Next Departures](https://github.com/stanczykwyatt/next-departures) - Menu bar app with live next departures from any GTFS-realtime transit feed, with delays, cancellations and alerts. Built with Swift 6, SwiftUI and AppKit.
+- [Right Folder](https://github.com/stanczykwyatt/right-folder) - Puts the folders open in Finder, recent folders and favorites beside every Open and Save dialog, one click or a shortcut away. Built with Swift 6, SwiftUI and AppKit.
+- [Tonecap](https://github.com/stanczykwyatt/tonecap) - Menu bar app that plays mechanical keyboard sounds as you type, synthesized from switch, plate, case and keycap settings instead of recordings. Built with Swift 6, SwiftUI and AVAudioEngine.
 
 ### MultiPlatform Applications
 
