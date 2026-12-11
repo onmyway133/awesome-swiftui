@@ -456,6 +456,9 @@ Introspect underlying UIKit components from SwiftUI
 - [Next Departures](https://github.com/stanczykwyatt/next-departures) - Menu bar app with live next departures from any GTFS-realtime transit feed, with delays, cancellations and alerts. Built with Swift 6, SwiftUI and AppKit.
 - [Right Folder](https://github.com/stanczykwyatt/right-folder) - Puts the folders open in Finder, recent folders and favorites beside every Open and Save dialog, one click or a shortcut away. Built with Swift 6, SwiftUI and AppKit.
 - [Tonecap](https://github.com/stanczykwyatt/tonecap) - Menu bar app that plays mechanical keyboard sounds as you type, synthesized from switch, plate, case and keycap settings instead of recordings. Built with Swift 6, SwiftUI and AVAudioEngine.
+- [Thrum](https://github.com/aonetimeusername/thrum) - Haptic feedback for the MacBook trackpad: a tick as you scroll, a detent as you pinch, a thump when a desktop swipe lands and a knock at the screen edge. Menu bar app in SwiftUI, with AppKit windows.
+- [Timbre](https://github.com/aonetimeusername/timbre) - Menu bar app that tunes everything the Mac plays separately for its built-in speakers, headphones and external speakers. SwiftUI with AppKit windows, sound through Core Audio process taps.
+- [Velvane](https://github.com/aonetimeusername/velvane) - Live wallpaper, a notch island for music and files, and clocks, text and pictures on the desktop. Menu bar app in SwiftUI, with AppKit windows and panels.
 
 ### MultiPlatform Applications
 
