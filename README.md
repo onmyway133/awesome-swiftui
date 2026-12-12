@@ -392,6 +392,7 @@ Introspect underlying UIKit components from SwiftUI
 - [Wudland](https://github.com/joexk1/wudland) - SwiftUI iPhone pixel village for calendar events, reminders, weather and encrypted coding-agent status. GPLv3; App Store review pending.
 - [StackConnect](https://github.com/r1b2ns/stack-connect) - App Store Connect and Firebase on iPhone and iPad: versions, metadata, TestFlight, reviews, certificates and Remote Config. Offline-first with SwiftData, keys in the Keychain, no server in between
 - [Waybill](https://github.com/Yvsleyen00941/Waybill) - Tactile 3D logistics idle diorama game for iPad built with RealityKit and SwiftUI.
+- [Swift-Realtime](https://github.com/wiroai/Swift-Realtime) - Realtime voice AI example built from system SwiftUI views: a live two-way voice conversation you can interrupt, live speech-to-text and streaming text-to-speech over the Wiro AI API, with no package dependencies. MIT; needs iOS 26 and a Wiro AI API key.
 
 ### tvOS
 
