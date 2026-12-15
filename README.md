@@ -462,6 +462,7 @@ Introspect underlying UIKit components from SwiftUI
 - [Timbre](https://github.com/aonetimeusername/timbre) - Menu bar app that tunes everything the Mac plays separately for its built-in speakers, headphones and external speakers. SwiftUI with AppKit windows, sound through Core Audio process taps.
 - [Velvane](https://github.com/aonetimeusername/velvane) - Live wallpaper, a notch island for music and files, and clocks, text and pictures on the desktop. Menu bar app in SwiftUI, with AppKit windows and panels.
 - [VoiceToText](https://github.com/gug007/voice-to-text) - Dictation app: press ⌥ Space, speak, and the transcript is pasted into the app you're in, after an optional review panel. Transcribes on the Mac with Parakeet or Whisper, offline after the model download, and records meetings from the microphone and system audio. SwiftUI views in AppKit windows and panels; MIT, with an iPhone companion app in the same repo.
+- [Peel](https://github.com/TuguiDragos/Peel) - Mac uninstaller that removes apps with every file they leave behind and shows why each file belongs. Everything goes to the Trash, and History puts it back. Built with Swift 6 and SwiftUI, with a few AppKit pieces.
 
 ### MultiPlatform Applications
 
