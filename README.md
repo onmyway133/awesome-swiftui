@@ -470,3 +470,4 @@ Introspect underlying UIKit components from SwiftUI
 
 - [Prism](https://github.com/soma-intelligence/prism) - Health app for iPhone, iPad, Mac and Vision Pro that reads Apple Health and computes daily sleep, recovery, strain, stress and energy scores on device. One SwiftUI target, Swift 6, AGPL-3.0.
 - [Oralo](https://github.com/CH563/oralo) - AI teleprompter for iPhone, iPad and Mac that follows your voice on-device, with pronunciation hints and a floating prompt window near the camera.
+- [PodLocal](https://github.com/JinghaoZhao/podlocal) - Podcast player and local AI note-taking studio for iPhone, iPad and Mac (`apps/ios/`, SwiftUI, zero external SPM dependencies, MIT). Transcribes on-device with iOS `SpeechAnalyzer` or Apple Silicon CoreML + MLX (~75x real-time, zero `HF_TOKEN`), renders live bilingual subtitles, 1-tap highlight quote cards, cross-episode Q&A, and Obsidian/Notion/Anki exports.
