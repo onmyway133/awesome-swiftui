@@ -334,6 +334,7 @@ Introspect underlying UIKit components from SwiftUI
 ### View
 
 - [liquid](https://github.com/maustinstar/liquid) Create a playful backsplash in SwiftUI.
+- [ExpandableText](https://github.com/ivan-magda/swiftui-expandable-text) - Text that renders markdown, truncates to a line limit, and expands on tap.
 
 ### Window
 
