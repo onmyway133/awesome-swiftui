@@ -183,7 +183,6 @@ Introspect underlying UIKit components from SwiftUI
 - [Burritos](https://github.com/guillermomuntaner/Burritos) - A collection of Swift Property Wrappers
 
 ## UI
-
 ### Animation
 
 - [swiftui-animation-library](https://github.com/amosgyamfi/swiftui-animation-library) - Useful SwiftUI animations including Loading/progress, Looping, On-off, Enter, Exit, Fade, Spin and Background animations
@@ -194,6 +193,7 @@ Introspect underlying UIKit components from SwiftUI
 - [swift-ui-animation-components-and-libraries](https://github.com/Ramotion/swift-ui-animation-components-and-libraries) - Swift UI libraries, iOS components and animations
 - [FlowMotion](https://github.com/GRimAce11/FlowMotion) - Physics-based springs, shared-element hero transitions, liquid morphing and a timeline DSL for choreographed animations.
 - [ShipSwift](https://github.com/signerlabs/ShipSwift) - SwiftUI animations, Metal shader backgrounds, charts and UI components from shipped apps.
+- [Lottie](https://github.com/airbnb/lottie-ios) - Render After Effects animations in SwiftUI.
 
 ### Button
 
