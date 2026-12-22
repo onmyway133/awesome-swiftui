@@ -171,6 +171,7 @@ SwiftUI Image loading and Animation framework powered by SDWebImage
 - [swiftui-guided-design](https://github.com/zbkkkkz/swiftui-guided-design) - Agent skill for Claude Code and Codex that renders SwiftUI design options before coding, builds only approved items and pixel-diffs frozen screens
 - [Stringers](https://github.com/komako-workshop/stringers) - Open-source AI Skill & CLI for indie SwiftUI builders: 300+ curated iOS UI design systems (`DESIGN.md`), 100 on-device 60fps SwiftUI animations, 166 real iPhone onboarding/paywall flows, and a zero-dependency 26-rule App Store rejection preflight scanner. MIT.
 - [native-anything](https://github.com/farisbasha/native-anything) - Agent skill and CLI that ports React Native and Expo apps to SwiftUI screen by screen, checking each screen against the original on the iOS simulator with a pixel parity board
+- [Mobile Design Skills](https://github.com/ivan-magda/mobile-design-skills) - Agent skills for designing platform-native iOS and Android interfaces that don't look AI-generated.
 
 ### Inspection
 
