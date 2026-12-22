@@ -135,6 +135,7 @@
 - [An alternative to SwiftUI's stacks + Spacer combo](https://fivestars.blog/swiftui/stack-spacer-alternatives.html)
 - [SwiftUI Sound Effects: AVAudioEngine Patterns for Button Taps](https://blipblip.click/swiftui-sound-effects)
 - [prepdev](https://prepdev.online/questions) - Animated iOS lessons and real interview questions, each with the answer to say out loud, follow-ups and mistakes to avoid. Paid, with a free lesson and the 10 most-asked questions answered free
+- [Looping video in SwiftUI without a gap](https://setskit.com/guides/loop-video-swiftui) - AVPlayerLooper in a UIViewRepresentable, pausing on scenePhase, and transparent HEVC on a clear layer.
 
 ### macOS
 
