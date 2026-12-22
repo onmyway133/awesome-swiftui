@@ -472,3 +472,4 @@ Introspect underlying UIKit components from SwiftUI
 
 - [Prism](https://github.com/soma-intelligence/prism) - Health app for iPhone, iPad, Mac and Vision Pro that reads Apple Health and computes daily sleep, recovery, strain, stress and energy scores on device. One SwiftUI target, Swift 6, AGPL-3.0.
 - [Oralo](https://github.com/CH563/oralo) - AI teleprompter for iPhone, iPad and Mac that follows your voice on-device, with pronunciation hints and a floating prompt window near the camera.
+- [TidyByte](https://github.com/YORDINDIA/tidybyte) - Photo and storage cleaner for iPhone, iPad and Mac: swipe-to-review photos on iPhone; junk, duplicate and app-leftover cleanup plus a system monitor on Mac. Swift 6, SwiftUI, MIT.
