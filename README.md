@@ -216,6 +216,7 @@ Introspect underlying UIKit components from SwiftUI
 - [BarChart](https://github.com/dawigr/BarChart) - SwiftUI Bar Chart
 - [GraphKit](https://github.com/Chronaemia/GraphKit) - Graphing library for SwiftUI 
 - [LightChart](https://github.com/pichukov/LightChart) SwiftUI charts
+- [Liveline Swift](https://github.com/ParthJadhav/liveline-swift) - Dependency-free SwiftUI charts for live data, candlesticks and distributions.
 
 ### Chat
 
