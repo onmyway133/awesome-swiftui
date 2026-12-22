@@ -333,6 +333,7 @@ Introspect underlying UIKit components from SwiftUI
 - [ToastUI](https://github.com/quanshousio/ToastUI) - A simple way to show toast in SwiftUI.
 - [AlertToast](https://github.com/elai950/AlertToast) - Present Apple-like alert & toast in SwiftUI
 - [LucidBanner](https://github.com/marinofaggiana/LucidBanner) - Banners, toasts and progress HUDs written as SwiftUI views, presented above the whole app with queueing and live updates.
+- [SwiftUIToast](https://github.com/ivan-magda/swiftui-toast) - Queue-managed toast notifications for SwiftUI.
 
 ### View
 
