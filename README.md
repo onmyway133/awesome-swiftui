@@ -419,6 +419,7 @@ Introspect underlying UIKit components from SwiftUI
 - [Lockpaw](https://github.com/sorkila/lockpaw) - macOS menu bar screen guard. Lock/unlock your screen with a hotkey while background tasks keep running.
 - [OhMyShot](https://github.com/MMFoundation/OhMyShot) - Native macOS menu bar app for screenshots, scrolling capture, annotation, pinning, screen recording, and on-device OCR, built with Swift 6, SwiftUI, and AppKit.
 - [Rime](https://github.com/Yvsleyen00941/Rime) - Minimalist macOS PDF reader where everything outside the page freezes into frosted ice for distraction-free focus.
+- [MacNotch](https://github.com/aashrithchittamuru/MacNotch) - Free Dynamic Island for the MacBook notch in SwiftUI: now playing with controls, Clock timers, AirPods battery, charging and live activities.
 - [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native SwiftUI macOS workspace dashboard and daily heads-up display with a 24h dial and triage signals.
 - [Tape](https://github.com/Yvsleyen00941/Tape) - Stock ticker for macOS in the empty corner beside the Dock: one listing at a time, in its logo's colour.
 - [Veil](https://github.com/Yvsleyen00941/Veil) - Focus app for macOS that freezes the whole screen over, except the one or two apps you're working in.
