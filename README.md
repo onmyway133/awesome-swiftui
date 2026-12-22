@@ -196,6 +196,7 @@ Introspect underlying UIKit components from SwiftUI
 - [FlowMotion](https://github.com/GRimAce11/FlowMotion) - Physics-based springs, shared-element hero transitions, liquid morphing and a timeline DSL for choreographed animations.
 - [ShipSwift](https://github.com/signerlabs/ShipSwift) - SwiftUI animations, Metal shader backgrounds, charts and UI components from shipped apps.
 - [Lottie](https://github.com/airbnb/lottie-ios) - Render After Effects animations in SwiftUI.
+- [Stagger](https://github.com/ivan-magda/swiftui-stagger-animation) - Cascade animations for lists, grids, and collections without manual delay math.
 
 ### Button
 
