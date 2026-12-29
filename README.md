@@ -174,6 +174,8 @@ SwiftUI Image loading and Animation framework powered by SDWebImage
 - [native-anything](https://github.com/farisbasha/native-anything) - Agent skill and CLI that ports React Native and Expo apps to SwiftUI screen by screen, checking each screen against the original on the iOS simulator with a pixel parity board
 - [Mobile Design Skills](https://github.com/ivan-magda/mobile-design-skills) - Agent skills for designing platform-native iOS and Android interfaces that don't look AI-generated.
 
+- [SwiftPeek](https://github.com/Michalogene/swiftpeek) - Local, interactive SwiftUI previews on Windows, with hot reload and a built-in MCP server for coding agents.
+
 ### Inspection
 
 - [ViewInspector](https://github.com/nalexn/ViewInspector) - Runtime inspection and unit testing of SwiftUI views
