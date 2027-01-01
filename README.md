@@ -175,6 +175,8 @@ SwiftUI Image loading and Animation framework powered by SDWebImage
 - [Mobile Design Skills](https://github.com/ivan-magda/mobile-design-skills) - Agent skills for designing platform-native iOS and Android interfaces that don't look AI-generated.
 - [swiftui-furkan-style](https://github.com/furkanvijapura/swiftui-furkan-style) - Claude Code skill and plugin with one engineer's SwiftUI and Swift standards: MVVM + Clean Architecture, Swift 6 strict concurrency, keyboard-safe layouts and commit conventions. Checks the deployment target before choosing `@Observable`. MIT.
 
+- [SwiftPeek](https://github.com/Michalogene/swiftpeek) - Local, interactive SwiftUI previews on Windows, with hot reload and a built-in MCP server for coding agents.
+
 ### Inspection
 
 - [ViewInspector](https://github.com/nalexn/ViewInspector) - Runtime inspection and unit testing of SwiftUI views
