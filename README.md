@@ -486,6 +486,7 @@ Introspect underlying UIKit components from SwiftUI
 - [Selkie](https://github.com/Yvsleyen00941/Selkie) - Trackpad sliders for macOS: hold a key and slide along an edge for volume and brightness. The live trackpad, water and sun are drawn in SwiftUI.
 - [Circularity](https://github.com/kunal12krishna/Circularity) - File converter that opens a wheel around the pointer while you drag a file, to convert it, fit it under a size limit or copy its text. SwiftUI settings and dialogs, AppKit panels and a Core Animation wheel; MIT, macOS 13+.
 - [Holeberry](https://github.com/pedrovieira/Holeberry) - Menu bar app that controls Pi-hole and unblocks the site in the current browser tab. AppKit menu with SwiftUI settings and WidgetKit widgets; MIT, macOS 14+.
+- [TapCap](https://github.com/AdeptusAstartes/TapCap) - Shows every touch in a UI automation, with Metal shader effects that glow, throw sparks, and bend the screen like water. Turns it into an App Store preview or demo video. SwiftUI; MIT, macOS 26+ on Apple silicon.
 
 ### MultiPlatform Applications
 
