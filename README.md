@@ -488,6 +488,7 @@ Introspect underlying UIKit components from SwiftUI
 - [Holeberry](https://github.com/pedrovieira/Holeberry) - Menu bar app that controls Pi-hole and unblocks the site in the current browser tab. AppKit menu with SwiftUI settings and WidgetKit widgets; MIT, macOS 14+.
 - [TapCap](https://github.com/AdeptusAstartes/TapCap) - Shows every touch in a UI automation, with Metal shader effects that glow, throw sparks, and bend the screen like water. Turns it into an App Store preview or demo video. SwiftUI; MIT, macOS 26+ on Apple silicon.
 - [OrbitDock](https://github.com/YSCCC-learner/OrbitDock) - Dual-orbit floating dock for macOS with a hover-expand pinned ring, an always-visible timed or unlimited task ring, direct mouse drag reordering, live unread badges, and cross-Space switching. SwiftUI views in AppKit windows, MIT.
+- [CapyBar](https://github.com/stepn1k/CapyBar) - Menu bar manager for macOS 27 that hides the icons of apps you pick and opens their menus from a searchable panel. SwiftUI views in an AppKit popover, no dependencies; MIT.
 
 ### MultiPlatform Applications
 
