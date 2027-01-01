@@ -477,6 +477,7 @@ Introspect underlying UIKit components from SwiftUI
 - [Lumen](https://github.com/ozeranskii/Lumen) - Controls Matter lights directly over Thread or Wi-Fi from a window, the menu bar, widgets and Shortcuts, without the Home app or a vendor cloud. SwiftUI with Matter.framework, WidgetKit and App Intents; MIT.
 - [OverflowBar](https://github.com/EvanProgramming/OverflowBar) - Drag menu bar icons between two rows in a SwiftUI layout editor and open their original menus from an AppKit panel.
 - [Dayshade](https://github.com/CoachSteff/dayshade) - Menu bar app that draws a calm wallpaper that follows the sun, shows your own logo and hides desktop icons before you share your screen. SwiftUI and AppKit; AGPL, free, macOS 15+ on Apple silicon.
+- [Agentshade](https://github.com/CoachSteff/agentshade) - Idle screen that maps every AI agent session at work (Claude Code, Codex, Cursor and more) and shows what each is doing; click a session for its details. SwiftUI and AppKit; GPL, free, macOS 15+ on Apple silicon.
 
 ### MultiPlatform Applications
 
