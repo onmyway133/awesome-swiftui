@@ -483,6 +483,7 @@ Introspect underlying UIKit components from SwiftUI
 - [Whatis](https://github.com/Cole-Godfrey/whatis-mac) - Menu bar app that says what the value you select in any app means, like a Unix time, cron schedule, exit code or magic number. SwiftUI views in an NSPopover; MIT, without network access.
 - [Petunia](https://github.com/TuguiDragos/Petunia) - Unofficial YouTube Music player with synced lyrics and video, in a window that takes the colors of whatever is playing. The YouTube Music page plays out of sight in a WebKit `WebPage` and the screens are SwiftUI, with a few AppKit pieces. Swift 6, GPL-3.0, macOS 26 or later on Apple silicon.
 - [Selkie](https://github.com/Yvsleyen00941/Selkie) - Trackpad sliders for macOS: hold a key and slide along an edge for volume and brightness. The live trackpad, water and sun are drawn in SwiftUI.
+- [Circularity](https://github.com/kunal12krishna/Circularity) - File converter that opens a wheel around the pointer while you drag a file, to convert it, fit it under a size limit or copy its text. SwiftUI settings and dialogs, AppKit panels and a Core Animation wheel; MIT, macOS 13+.
 
 ### MultiPlatform Applications
 
