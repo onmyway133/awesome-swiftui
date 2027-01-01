@@ -482,6 +482,7 @@ Introspect underlying UIKit components from SwiftUI
 - [Agentshade](https://github.com/CoachSteff/agentshade) - Idle screen that maps every AI agent session at work (Claude Code, Codex, Cursor and more) and shows what each is doing; click a session for its details. SwiftUI and AppKit; GPL, free, macOS 15+ on Apple silicon.
 - [Whatis](https://github.com/Cole-Godfrey/whatis-mac) - Menu bar app that says what the value you select in any app means, like a Unix time, cron schedule, exit code or magic number. SwiftUI views in an NSPopover; MIT, without network access.
 - [Petunia](https://github.com/TuguiDragos/Petunia) - Unofficial YouTube Music player with synced lyrics and video, in a window that takes the colors of whatever is playing. The YouTube Music page plays out of sight in a WebKit `WebPage` and the screens are SwiftUI, with a few AppKit pieces. Swift 6, GPL-3.0, macOS 26 or later on Apple silicon.
+- [Selkie](https://github.com/Yvsleyen00941/Selkie) - Trackpad sliders for macOS: hold a key and slide along an edge for volume and brightness. The live trackpad, water and sun are drawn in SwiftUI.
 
 ### MultiPlatform Applications
 
