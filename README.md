@@ -481,6 +481,7 @@ Introspect underlying UIKit components from SwiftUI
 - [Dayshade](https://github.com/CoachSteff/dayshade) - Menu bar app that draws a calm wallpaper that follows the sun, shows your own logo and hides desktop icons before you share your screen. SwiftUI and AppKit; AGPL, free, macOS 15+ on Apple silicon.
 - [Agentshade](https://github.com/CoachSteff/agentshade) - Idle screen that maps every AI agent session at work (Claude Code, Codex, Cursor and more) and shows what each is doing; click a session for its details. SwiftUI and AppKit; GPL, free, macOS 15+ on Apple silicon.
 - [Whatis](https://github.com/Cole-Godfrey/whatis-mac) - Menu bar app that says what the value you select in any app means, like a Unix time, cron schedule, exit code or magic number. SwiftUI views in an NSPopover; MIT, without network access.
+- [Petunia](https://github.com/TuguiDragos/Petunia) - Unofficial YouTube Music player with synced lyrics and video, in a window that takes the colors of whatever is playing. The YouTube Music page plays out of sight in a WebKit `WebPage` and the screens are SwiftUI, with a few AppKit pieces. Swift 6, GPL-3.0, macOS 26 or later on Apple silicon.
 
 ### MultiPlatform Applications
 
