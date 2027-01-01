@@ -327,6 +327,7 @@ Introspect underlying UIKit components from SwiftUI
 
 - [swiftui-sliders](https://github.com/spacenation/swiftui-sliders) - SwiftUI Sliders with custom styles
 - [Sliders-SwiftUI](https://github.com/kieranb662/Sliders-SwiftUI) - Collection of unique fully customizable SwiftUI sliders, joysticks, trackpads and more!
+- [SelkieSliders](https://github.com/Yvsleyen00941/SelkieSliders) - A volume slider drawn as a rising tide and a brightness slider drawn as a climbing sun
 
 ### TabBar
 
