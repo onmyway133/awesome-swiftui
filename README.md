@@ -176,6 +176,7 @@ SwiftUI Image loading and Animation framework powered by SDWebImage
 - [swiftui-furkan-style](https://github.com/furkanvijapura/swiftui-furkan-style) - Claude Code skill and plugin with one engineer's SwiftUI and Swift standards: MVVM + Clean Architecture, Swift 6 strict concurrency, keyboard-safe layouts and commit conventions. Checks the deployment target before choosing `@Observable`. MIT.
 
 - [SwiftPeek](https://github.com/Michalogene/swiftpeek) - Local, interactive SwiftUI previews on Windows, with hot reload and a built-in MCP server for coding agents.
+- [ios-build-template](https://github.com/Meridian-15/ios-build-template) - Minimal MIT SwiftUI app template with a GitHub Actions workflow that runs iOS Simulator tests, signs with an isolated keychain to avoid errSecInternalComponent, and uploads to TestFlight without Fastlane.
 
 ### Inspection
 
