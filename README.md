@@ -143,6 +143,7 @@
 - [SwiftUI for Mac on Big Sur](https://troz.net/post/2020/swiftui_mac_big_sur/)
 - [AppKit is done](https://kean.blog/post/appkit-is-done) 
 - [Keeping a macOS Terminal UI Responsive During Large SSH Output Bursts](https://nexusshell.hashnode.dev/keeping-a-macos-terminal-ui-responsive-during-large-ssh-output-bursts) - Backpressure and frame-coalesced rendering for a SwiftUI and WebKit terminal.
+- [Why 120 Hz Scrolling Still Stuttered (and Text Blurred) When Building a Mac-to-Mac Remote Desktop](https://dev.to/pin_pong/why-120-hz-scrolling-still-stuttered-and-text-blurred-when-building-a-mac-to-mac-remote-desktop-ig6) - Diagnosing macOS AppKit scroll-event cadence and VideoToolbox 4:2:0 vs 4:2:2 10-bit text clarity on Apple Silicon.
 
 ## Libraries
 
