@@ -178,6 +178,7 @@ SwiftUI Image loading and Animation framework powered by SDWebImage
 - [SwiftPeek](https://github.com/Michalogene/swiftpeek) - Local, interactive SwiftUI previews on Windows, with hot reload and a built-in MCP server for coding agents.
 - [ios-build-template](https://github.com/Meridian-15/ios-build-template) - Minimal MIT SwiftUI app template with a GitHub Actions workflow that runs iOS Simulator tests, signs with an isolated keychain to avoid errSecInternalComponent, and uploads to TestFlight without Fastlane.
 - [LogBrew](https://github.com/LogBrewCo/sdk/tree/main/swift/logbrew-swift) - MIT-licensed Swift SDK for error tracking, crash reporting, structured logs, and URLSession tracing in Apple apps, paired with an MCP server and generous free tier so coding agents can read production issues.
+- [Apple Docs 2.0 MCP](https://github.com/mishafyi/Apple-Docs-2.0-MCP) - MCP server that lets coding agents read Apple's SwiftUI documentation, sample code and WWDC sessions before they write a view, then check the Swift files for outdated APIs
 
 ### Inspection
 
